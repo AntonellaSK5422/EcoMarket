@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoMarket – Orgánicos Premium</title>
+
+    <!-- Fuentes y Bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg shadow-sm bg-white py-3">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">
+                <img src="images/logo.png">
+</a>
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#productos">Productos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header id="inicio" class="hero">
+        <div class="text-center hero-content">
+            <h1>Alimentos Orgánicos y Frescos</h1>
+            <p>Disfruta calidad premium directamente del campo a tu mesa.</p>
+            <a href="#productos" class="btn btn-lg btn-dark mt-3">Explorar Productos</a>
+        </div>
+    </header>
+
+    <!-- PRODUCTOS -->
+    <section id="productos" class="container py-5">
+        <h2 class="text-center fw-bold mb-4">Productos Destacados</h2>
+
+        <div class="row g-4">
+
+            <!-- PRODUCTO 1 -->
+            <div class="col-lg-3 col-sm-6">
+                <div class="card-prod">
+                    <img src="images/producto1.jpg" alt="">
+                    <h5>Tomates Italianos</h5>
+                    <p>Jugosos, frescos y de cultivo ecológico.</p>
+                    <button onclick="agregarCarrito('Tomates Italianos')">Añadir al Carrito</button>
+                </div>
+            </div>
+
+            <!-- PRODUCTO 2 -->
+            <div class="col-lg-3 col-sm-6">
+                <div class="card-prod">
+                    <img src="images/producto2.jpg" alt="">
+                    <h5>Frambuesas Naturales</h5>
+                    <p>Dulces y llenas de antioxidantes.</p>
+                    <button onclick="agregarCarrito('Frambuesas Naturales')">Añadir al Carrito</button>
+                </div>
+            </div>
+
+            <!-- PRODUCTO 3 -->
+            <div class="col-lg-3 col-sm-6">
+                <div class="card-prod">
+                    <img src="images/producto3.jpg" alt="">
+                    <h5>Lechuga Orgánica</h5>
+                    <p>Perfecta para ensaladas frescas.</p>
+                    <button onclick="agregarCarrito('Lechuga Orgánica')">Añadir al Carrito</button>
+                </div>
+            </div>
+
+            <!-- PRODUCTO 4 -->
+            <div class="col-lg-3 col-sm-6">
+                <div class="card-prod">
+                    <img src="images/producto4.jpg" alt="">
+                    <h5>Naranjas de Huerto</h5>
+                    <p>Ricas en vitamina C y sabor intenso.</p>
+                    <button onclick="agregarCarrito('Naranjas de Huerto')">Añadir al Carrito</button>
+                </div>
+            </div>
+
+            <!-- PRODUCTO 5 -->
+            <div class="col-lg-3 col-sm-6">
+                <div class="card-prod">
+                    <img src="images/producto5.jpg" alt="">
+                    <h5>Pepinos Frescos</h5>
+                    <p>Crujientes y libres de pesticidas.</p>
+                    <button onclick="agregarCarrito('Pepinos Frescos')">Añadir al Carrito</button>
+                </div>
+            </div>
+
+            <!-- PRODUCTO 6 -->
+            <div class="col-lg-3 col-sm-6">
+                <div class="card-prod">
+                    <img src="images/producto6.jpg" alt="">
+                    <h5>Peras Orgánicas</h5>
+                    <p>Dulces, suaves y perfectas para postres.</p>
+                    <button onclick="agregarCarrito('Peras Orgánicas')">Añadir al Carrito</button>
+                </div>
+            </div>
+
+            <!-- PRODUCTO 7 -->
+            <div class="col-lg-3 col-sm-6">
+                <div class="card-prod">
+                    <img src="images/producto7.jpg" alt="">
+                    <h5>Paltas Premium</h5>
+                    <p>Cremosas y de alta calidad.</p>
+                    <button onclick="agregarCarrito('Paltas Premium')">Añadir al Carrito</button>
+                </div>
+            </div>
+
+            <!-- PRODUCTO 8 -->
+            <div class="col-lg-3 col-sm-6">
+                <div class="card-prod">
+                    <img src="images/producto8.jpg" alt="">
+                    <h5>Bananas Dulces</h5>
+                    <p>Maduradas naturalmente. 100% orgánicas.</p>
+                    <button onclick="agregarCarrito('Bananas Dulces')">Añadir al Carrito</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="container py-5">
+        <h2 class="text-center fw-bold mb-3">Contáctanos</h2>
+
+        <div class="contact-box mx-auto">
+            <form id="formContacto">
+                <label>Nombre Completo</label>
+                <input type="text" id="nombre" required>
+
+                <label>Correo Electrónico</label>
+                <input type="email" id="correo" required>
+
+                <label>Mensaje</label>
+                <textarea id="mensaje" rows="4" required></textarea>
+
+                <button class="btn-dark">Enviar</button>
+            </form>
+            <p id="msg"></p>
+        </div>
+    </section>
+
+    <footer class="footer text-center py-3">
+        © 2025 EcoMarket 
+    </footer>
+
+<script>
+function agregarCarrito(producto) {
+    alert(producto + " ha sido añadido al carrito.");
+}
+
+document.getElementById("formContacto").addEventListener("submit", function(e) {
+    e.preventDefault();
+    document.getElementById("msg").innerText = "¡Mensaje enviado con éxito!";
+    this.reset();
+});
+</script>
+
+</body>
+</html>
